@@ -7,7 +7,7 @@
         "build": "npm-run-all build:*"
     },
     "devDependencies": {
-        "cssnano": "^10.0.0",
+        "cssnano": "^10.0.1",
         "esbuild": "^0.28.2",
         "npm-run-all2": "^9.1.0",
         "postcss": "^8.5.34",
